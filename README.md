@@ -14,7 +14,7 @@ For schools, colleges, offices, hospitals and events. Works offline on Windows a
 ![macOS](https://img.shields.io/badge/macOS-Apple%20silicon%20%7C%20Intel-111111)
 ![Free trial](https://img.shields.io/badge/free%20trial-15%20days-16a34a)
 
-[Website](https://idcraft-studio-9q9.pages.dev) · [Download](#-download) · [Features](#-features) · [What's new](#-whats-new-in-146) · [Install help](#-install) · [Licence](#-licence-and-prices) · [FAQ](#-questions)
+[Website](https://idcraft-studio-9q9.pages.dev) · [Download](#-download) · [Features](#-features) · [What's new](#-whats-new-in-148) · [Install help](#-install) · [Licence](#-licence-and-prices) · [FAQ](#-questions)
 
 </div>
 
