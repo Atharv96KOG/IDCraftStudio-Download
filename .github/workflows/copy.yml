@@ -1,0 +1,29 @@
+name: Copy release files
+on:
+  push:
+    branches: [tmp-release-file-copy]
+permissions:
+  contents: write
+jobs:
+  copy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    env:
+      GH_TOKEN: ${{ github.token }}
+      REPO: ${{ github.repository }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          fail=0
+          while IFS=$'\t' read -r tag name size digest url; do
+            have=$(gh api "repos/$REPO/releases/tags/$tag" --jq ".assets[]|select(.name==\"$name\" and .state==\"uploaded\")|.digest")
+            [ "$have" = "$digest" ] && { echo "have $tag $name"; continue; }
+            mkdir -p dl; ok=0
+            for a in 1 2 3; do
+              curl -fsSL --retry 3 -o "dl/$name" "$url" && [ "sha256:$(sha256sum "dl/$name" | cut -d' ' -f1)" = "$digest" ] && gh release upload "$tag" "dl/$name" -R "$REPO" --clobber && { ok=1; break; }
+              sleep 10
+            done
+            rm -f "dl/$name"
+            [ $ok = 1 ] && echo "ok $tag $name" || { echo "FAIL $tag $name"; fail=1; }
+          done < files.tsv
+          exit $fail
