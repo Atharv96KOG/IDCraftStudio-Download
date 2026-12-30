@@ -43,6 +43,7 @@ These links always give the newest version. Every feature is free to try for **1
 | 📸 **Photos** | Match photos to people by file name, or take them with a webcam. One-click face crop, straighten, colour fix and background change. |
 | 🖨️ **Print** | Many cards per A4 or Letter sheet with cut marks, or straight to a card printer. Save as PDF, JPG or high-resolution images. |
 | 📏 **Any unit** | Show and type sizes in mm, cm, inches, feet, points or pixels. |
+| 🔤 **Fonts** | 1,900+ Google Fonts in every language, or upload your own. They keep working without internet. |
 | 🌐 **12 languages** | English, मराठी, हिन्दी, ગુજરાતી, বাংলা, ਪੰਜਾਬੀ, ଓଡ଼ିଆ, தமிழ், తెలుగు, ಕನ್ನಡ, മലയാളം and اردو — for the screens and for card text. Kruti Dev files show exactly as typed. |
 | 🪪 **Craftu helper** | A friendly helper on every screen. Ask how to do anything, or let it do jobs step by step — you approve every step and can undo any change. |
 | 💾 **Backup & history** | See your work history, back up everything or just one template, automatic daily backup, restore only what you need. |
@@ -50,16 +51,24 @@ These links always give the newest version. Every feature is free to try for **1
 
 ---
 
-## 🆕 What's new in 1.4.7
+## 🆕 What's new in 1.4.8
 
+- **🔤 1,900+ fonts, every language** — all Google Fonts with a preview of each. A font downloads once when you pick it, then works without internet. Names in Hindi, Marathi, Tamil, Urdu, Thai, Arabic, Chinese, Russian and more print correctly.
+- **Upload your own fonts** — the new **🔤 Fonts** button is on the Design and the Records & Print page.
+- **🤖 Craftu does much more** — fonts, text style, wording, records, export and backup; several jobs in one message ("make the name bold, then print"); and answers about your own records ("who has no photo?"). It asks first, and changes can be undone.
+- **📖 Animated quick start and guided tour** — see the five steps, then let the tour light up the real buttons.
+- **👁 Card preview while you type** — the record window shows the finished card.
+- **Double-click to open** — backup and template files open straight in the app.
+
+<details>
+<summary><b>Earlier versions</b></summary>
+
+**1.4.7**
 - **💾 Backup & history** — see everything done in the app, day by day (records added or changed, photos, printed cards, design changes). Back up just one template, one day's work, or everything, with one click.
 - **Automatic daily backup** — the app saves a backup of all your data every day by itself (the last 10 are kept).
 - **Restore only what you need** — pick which templates to bring back from a backup; everything else stays. Your current data is saved first, just in case.
 - **📖 User guide inside the app** — quick start, every feature explained with "Show me" buttons, and fixes for common problems, in all 12 languages.
 - **✨ AI edit for one photo or all** — fix a single photo from its row, or all photos at once.
-
-<details>
-<summary><b>Earlier versions</b></summary>
 
 **1.4.6**
 - **Shree-Lipi in more languages** — Excel and Word files typed in Shree-Lipi **Tamil** (Shree-Tam-0802), **Kannada** (Shree-Kan-0850), **Telugu** (Shree-Tel-0900 / 0902 / 0908W) and **Odia** are now turned into proper Unicode on import.
